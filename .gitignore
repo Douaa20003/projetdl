@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.h5
+*.pth
+*.pt
+*.bin
+*.zip
+
+# Datasets
+archive/
+*.csv
